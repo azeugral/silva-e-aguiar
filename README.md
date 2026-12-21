@@ -9,6 +9,6 @@ Prévia: https://azeugral.github.io/silva-e-aguiar/ (noindex). Fonte: cartão de
 
 ## CONFIRMAR
 - Áreas de atuação (proposta: cível e contratos, família e sucessões, trabalho, previdenciário, consumidor, criminal).
-- Domínio sa-advocacia.com.br: NÃO resolve (sem site e sem e-mail) em 21/12/2026. Os e-mails do cartão podem não estar funcionando.
+- Domínio CERTO é sa-advogados.com.br (o cartão saiu com "advocacia" por engano, confirmado pelo Pedro em 21/12). Registrado até 11/02/2028, DNS do registro.br, e-mail Zoho ATIVO, SEM site (sem registro A). E-mails do site já trocados.
 - OAB da sociedade, ano de fundação, horário, atendimento online.
 - Fotos dos sócios e do escritório (hoje: placas tipográficas).
