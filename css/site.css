@@ -26,8 +26,8 @@ h2{font:600 clamp(32px,3.2vw + 12px,54px)/1.08 var(--serif);letter-spacing:-.01e
 /* botões retos */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;font:700 15px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease)}
 .btn:active{transform:translateY(1px)}
-.btn-ouro{background:linear-gradient(180deg,#ecd49b,#c9a35e);color:#1a1207;border-color:#d9b877}
-.btn-ouro:hover{background:linear-gradient(180deg,#f6e3b5,#d6b674)}
+.btn-ouro{background:var(--ouro);color:#14100a;border-color:var(--ouro)}
+.btn-ouro:hover{background:var(--ouro-luz);border-color:var(--ouro-luz)}
 .btn-linha{border-color:rgba(214,182,116,.55);color:var(--ouro-luz)}
 .btn-linha:hover{border-color:var(--ouro);background:rgba(214,182,116,.08)}
 .btn-escuro{background:var(--tinta);color:var(--ouro-luz);border-color:var(--osso)}
@@ -126,11 +126,12 @@ h2{font:600 clamp(32px,3.2vw + 12px,54px)/1.08 var(--serif);letter-spacing:-.01e
 /* sócios */
 .socios{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px)}
 .socio{display:flex;flex-direction:column;align-items:center;text-align:center}
-.placa{position:relative;width:100%;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:var(--bg);border:1px solid var(--linha);outline:var(--pp) solid rgba(255,240,210,.035);outline-offset:calc(var(--pp) * -1 - 1px);overflow:hidden;transition:border-color .3s var(--ease)}
-.placa::after{content:"";position:absolute;inset:var(--pp);border:1px solid rgba(214,182,116,.16);pointer-events:none}
+.placa{position:relative;width:100%;aspect-ratio:16/10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,1.6vw,20px);border:1px solid var(--linha);padding:var(--pp);transition:border-color .3s var(--ease)}
+.placa::after{content:"";position:absolute;inset:var(--pp);border:1px solid rgba(214,182,116,.12);pointer-events:none}
 .socio:hover .placa{border-color:var(--ouro)}
-.placa-sa{position:absolute;height:84%;width:auto;opacity:.08;-webkit-mask:url(../img/sa-chapado.svg) center/100% 100% no-repeat;mask:url(../img/sa-chapado.svg) center/100% 100% no-repeat}
-.placa-nome{position:relative;font:700 clamp(54px,6vw,92px)/1 var(--serif);letter-spacing:-.01em;background:linear-gradient(180deg,#f3dfae 0%,#d9b877 46%,#b48a4a 54%,#e7cc92 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #5b3e18)}
+.placa-sa{display:block;width:clamp(30px,2.6vw,38px);aspect-ratio:516/559;background:var(--ouro);-webkit-mask:url(../img/sa-chapado.svg) center/100% 100% no-repeat;mask:url(../img/sa-chapado.svg) center/100% 100% no-repeat}
+.placa-nome{display:block;padding-left:.32em;font:400 clamp(30px,2.4vw + 14px,46px)/1.2 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--osso);white-space:nowrap}
+.placa-fio{display:block;width:40px;height:1px;background:var(--ouro)}
 .socio-txt{padding:28px 10px 0}
 .socio-cargo{margin:0;font:700 12.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ouro)}
 .socio h3{margin:12px 0 0;font:600 clamp(24px,1vw + 17px,30px)/1.15 var(--serif);color:var(--osso)}
@@ -253,3 +254,7 @@ body::after{content:"";position:fixed;inset:-60%;z-index:90;pointer-events:none;
 @keyframes fv-grao{0%{transform:translate(0,0)}16%{transform:translate(-4%,3%)}33%{transform:translate(3%,-5%)}50%{transform:translate(-2%,6%)}66%{transform:translate(5%,1%)}83%{transform:translate(-5%,-3%)}}
 @media (max-width:900px){body::after{opacity:.06}}
 @media (prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
+
+/* quebra de linha sem palavra sozinha: equilibrada nos textos curtos, "pretty" nos longos */
+p,li,summary,blockquote{text-wrap:pretty}
+h1,h2,h3,.cab p,.hero-frase,.area p,.passo,.dados li,.faq summary,.socio-txt p,.form-nota,.aviso,.oficial>p,.canais li,.contatos p{text-wrap:balance}
