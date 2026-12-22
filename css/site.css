@@ -126,12 +126,11 @@ h2{font:600 clamp(32px,3.2vw + 12px,54px)/1.08 var(--serif);letter-spacing:-.01e
 /* sócios */
 .socios{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px)}
 .socio{display:flex;flex-direction:column;align-items:center;text-align:center}
-.placa{position:relative;width:100%;aspect-ratio:16/10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,1.6vw,20px);border:1px solid var(--linha);padding:var(--pp);transition:border-color .3s var(--ease)}
-.placa::after{content:"";position:absolute;inset:var(--pp);border:1px solid rgba(214,182,116,.12);pointer-events:none}
-.socio:hover .placa{border-color:var(--ouro)}
-.placa-sa{display:block;width:clamp(30px,2.6vw,38px);aspect-ratio:516/559;background:var(--ouro);-webkit-mask:url(../img/sa-chapado.svg) center/100% 100% no-repeat;mask:url(../img/sa-chapado.svg) center/100% 100% no-repeat}
-.placa-nome{display:block;padding-left:.32em;font:400 clamp(30px,2.4vw + 14px,46px)/1.2 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--osso);white-space:nowrap}
-.placa-fio{display:block;width:40px;height:1px;background:var(--ouro)}
+.retrato{position:relative;margin:0;width:100%;max-width:440px;padding:var(--pp);background:rgba(255,240,210,.035);border:1px solid var(--linha);transition:border-color .3s var(--ease)}
+.retrato::after{content:"";position:absolute;inset:var(--pp);border:1px solid rgba(243,223,174,.12);pointer-events:none}
+.retrato img{width:100%;aspect-ratio:4/5;object-fit:cover;-webkit-user-drag:none;transition:filter .3s var(--ease)}
+.socio:hover .retrato{border-color:var(--ouro)}
+.socio:hover .retrato img{filter:brightness(1.06)}
 .socio-txt{padding:28px 10px 0}
 .socio-cargo{margin:0;font:700 12.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ouro)}
 .socio h3{margin:12px 0 0;font:600 clamp(24px,1vw + 17px,30px)/1.15 var(--serif);color:var(--osso)}
@@ -229,6 +228,7 @@ textarea{resize:vertical}
   .passo{padding:22px 12px;font-size:14.5px}.passo strong{font-size:12.5px;letter-spacing:.12em}
   .dados li{padding:18px 14px;font-size:14px}.dados strong{font-size:18px}
   .socios{grid-template-columns:1fr;gap:56px}
+  .oab-vazio{display:none}
   .chips{grid-template-columns:1fr 1fr}
   .duas{grid-template-columns:1fr;gap:0}
   .canais li{padding:18px 8px}.canais a{font-size:14.5px}
