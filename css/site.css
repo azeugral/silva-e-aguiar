@@ -1,7 +1,7 @@
 /* Silva e Aguiar Advogados · identidade do cartão: preto, ouro 3D, Calibri (Carlito) e serifada pesada */
 @font-face{font-family:Carlito;src:url(../fonts/carlito-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:Carlito;src:url(../fonts/carlito-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
-@font-face{font-family:'Source Serif 4';src:url(../fonts/sourceserif4-var.woff2) format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url(../fonts/sourceserif4-var.woff2) format('woff2');font-weight:500 700;font-display:swap}
 
 :root{
   --bg:#070605; --bg2:rgba(255,240,210,.018); --tinta:#14110c;
@@ -124,18 +124,22 @@ h2{font:600 clamp(32px,3.2vw + 12px,54px)/1.08 var(--serif);letter-spacing:-.01e
 .area .cu{display:none}
 
 /* sócios */
-.socios{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px)}
-.socio{display:flex;flex-direction:column;align-items:center;text-align:center}
+.socios{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(20px,3vw,40px);row-gap:0}
+.socio{display:grid;grid-row:span 6;grid-template-rows:subgrid;justify-items:center;align-content:start;row-gap:0;text-align:center}
 .retrato{position:relative;margin:0;width:100%;max-width:440px;padding:var(--pp);background:rgba(255,240,210,.035);border:1px solid var(--linha);transition:border-color .3s var(--ease)}
 .retrato::after{content:"";position:absolute;inset:var(--pp);border:1px solid rgba(243,223,174,.12);pointer-events:none}
 .retrato img{width:100%;aspect-ratio:4/5;object-fit:cover;-webkit-user-drag:none;transition:filter .3s var(--ease)}
 .socio:hover .retrato{border-color:var(--ouro)}
 .socio:hover .retrato img{filter:brightness(1.06)}
-.socio-txt{padding:28px 10px 0}
+.socio-txt{display:contents}
+.socio-cargo{padding-top:28px}
+.socio-txt .btn{align-self:end}
+.dom{white-space:nowrap}
+.so-m{display:none}
 .socio-cargo{margin:0;font:700 12.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ouro)}
 .socio h3{margin:12px 0 0;font:600 clamp(24px,1vw + 17px,30px)/1.15 var(--serif);color:var(--osso)}
 .socio-oab{margin:10px 0 0;font-size:15.5px;letter-spacing:.08em;color:var(--suave)}
-.socio-ct{margin:6px 0 20px;font-size:16px}
+.socio-ct{margin:6px 0 20px;font-size:16px;align-self:start}
 .socio-ct a{color:var(--texto);text-decoration-color:rgba(214,182,116,.4);text-underline-offset:3px}
 
 /* atendimento */
@@ -227,8 +231,15 @@ textarea{resize:vertical}
   .area{padding:24px 12px}.area h3{font-size:19px}.area .lg{display:none}.area .cu{display:inline}.area p{font-size:14.5px}
   .passo{padding:22px 12px;font-size:14.5px}.passo strong{font-size:12.5px;letter-spacing:.12em}
   .dados li{padding:18px 14px;font-size:14px}.dados strong{font-size:18px}
-  .socios{grid-template-columns:1fr;gap:56px}
-  .oab-vazio{display:none}
+  .socios{column-gap:clamp(10px,3.4vw,16px)}
+  .retrato{--pp:5px}
+  .socio-cargo{padding-top:16px}
+  .so-m{display:inline}
+  .socio-cargo{font-size:11px;letter-spacing:.16em}
+  .socio h3{margin-top:8px;font-size:clamp(16px,4.4vw,19px);line-height:1.2}
+  .socio-oab{margin-top:8px;font-size:clamp(11.5px,3.2vw,13px);letter-spacing:.02em;line-height:1.5}
+  .socio-ct{margin:6px 0 14px;font-size:clamp(11.5px,3.2vw,13px);line-height:1.45}
+  .socio-txt .btn{width:100%;min-height:44px;padding:0 8px;font-size:12.5px;letter-spacing:.12em}
   .chips{grid-template-columns:1fr 1fr}
   .duas{grid-template-columns:1fr;gap:0}
   .canais li{padding:18px 8px}.canais a{font-size:14.5px}

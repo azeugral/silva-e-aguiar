@@ -15,15 +15,18 @@
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preload" href="img/sa-ouro.webp" as="image">
 <link rel="preload" href="img/escrita.svg" as="image">
+<link rel="preload" href="img/sa-chapado.svg" as="image">
 <link rel="preload" href="fonts/carlito-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://maps.google.com">
 <link rel="preload" href="fonts/sourceserif4-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=5">
+<link rel="stylesheet" href="css/site.css?v=8">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
 <header class="nav" id="topo">
   <a class="nav-marca" href="#inicio" aria-label="Silva e Aguiar Advogados, início">
-    <img src="img/sa-ouro.webp" alt="" class="nav-sa" width="516" height="559">
+    <img src="img/sa-ouro-p.webp" alt="" class="nav-sa" width="185" height="200">
   </a>
   <nav class="nav-links" aria-label="Seções">
     <a href="#escritorio">Escritório</a>
@@ -50,7 +53,7 @@
   <div class="hero-luz" aria-hidden="true"></div>
   <div class="hero-in">
     <h1 class="marca">
-      <span class="m-sa"><img src="img/sa-ouro.webp" alt="" width="516" height="559"><i class="brilho" aria-hidden="true"></i></span>
+      <span class="m-sa"><img src="img/sa-ouro.webp" alt="" width="702" height="760" fetchpriority="high"><i class="brilho" aria-hidden="true"></i></span>
       <span class="m-fio" aria-hidden="true"></span>
       <span class="m-nome">
         <span class="m-esc"><img src="img/escrita.svg" alt="Silva e Aguiar" width="1184" height="675"><i class="brilho" aria-hidden="true"></i></span>
@@ -107,23 +110,23 @@
   </div>
   <div class="socios">
     <article class="socio sobe">
-      <figure class="retrato"><img src="img/cleber.webp" alt="Retrato do advogado João Cleber da Silva" width="960" height="1200"></figure>
+      <figure class="retrato"><img src="img/cleber.webp" srcset="img/cleber-520.webp 520w, img/cleber.webp 960w" sizes="(max-width:640px) 46vw, 440px" alt="Retrato do advogado João Cleber da Silva" width="960" height="1200" decoding="async"></figure>
       <div class="socio-txt">
         <p class="socio-cargo">Sócio</p>
-        <h3>João Cleber da Silva</h3>
+        <h3>João Cleber <br class="so-m">da Silva</h3>
         <p class="socio-oab">OAB/MG 136.321<br>OAB/RJ&nbsp;178.094</p>
-        <p class="socio-ct"><a href="mailto:cleber@sa-advogados.com.br">cleber@sa-advogados.com.br</a></p>
-        <a class="btn btn-linha" href="https://wa.me/5532988603030?text=Ol%C3%A1%2C%20Dr.%20Cleber!%20Vim%20pelo%20site%20do%20Silva%20e%20Aguiar%20e%20gostaria%20de%20falar%20sobre%20um%20caso." target="_blank" rel="noopener">Falar com Dr. Cleber</a>
+        <p class="socio-ct"><a href="mailto:cleber@sa-advogados.com.br">cleber@<wbr><span class="dom">sa-advogados.com.br</span></a></p>
+        <a class="btn btn-linha" href="https://wa.me/5532988603030?text=Ol%C3%A1%2C%20Dr.%20Cleber!%20Vim%20pelo%20site%20do%20Silva%20e%20Aguiar%20e%20gostaria%20de%20falar%20sobre%20um%20caso." target="_blank" rel="noopener"><span class="lg">Falar com Dr. Cleber</span><span class="cu">WhatsApp</span></a>
       </div>
     </article>
     <article class="socio sobe">
-      <figure class="retrato"><img src="img/pedro.webp" alt="Retrato do advogado Pedro Henrique Aguiar" width="960" height="1200"></figure>
+      <figure class="retrato"><img src="img/pedro.webp" srcset="img/pedro-520.webp 520w, img/pedro.webp 960w" sizes="(max-width:640px) 46vw, 440px" alt="Retrato do advogado Pedro Henrique Aguiar" width="960" height="1200" decoding="async"></figure>
       <div class="socio-txt">
         <p class="socio-cargo">Sócio</p>
-        <h3>Pedro Henrique Aguiar</h3>
-        <p class="socio-oab">OAB/MG 247.178<span class="oab-vazio"><br>&nbsp;</span></p>
-        <p class="socio-ct"><a href="mailto:pedro@sa-advogados.com.br">pedro@sa-advogados.com.br</a></p>
-        <a class="btn btn-linha" href="https://wa.me/5532988916855?text=Ol%C3%A1%2C%20Dr.%20Pedro!%20Vim%20pelo%20site%20do%20Silva%20e%20Aguiar%20e%20gostaria%20de%20falar%20sobre%20um%20caso." target="_blank" rel="noopener">Falar com Dr. Pedro</a>
+        <h3>Pedro Henrique <br class="so-m">Aguiar</h3>
+        <p class="socio-oab">OAB/MG 247.178</p>
+        <p class="socio-ct"><a href="mailto:pedro@sa-advogados.com.br">pedro@<wbr><span class="dom">sa-advogados.com.br</span></a></p>
+        <a class="btn btn-linha" href="https://wa.me/5532988916855?text=Ol%C3%A1%2C%20Dr.%20Pedro!%20Vim%20pelo%20site%20do%20Silva%20e%20Aguiar%20e%20gostaria%20de%20falar%20sobre%20um%20caso." target="_blank" rel="noopener"><span class="lg">Falar com Dr. Pedro</span><span class="cu">WhatsApp</span></a>
       </div>
     </article>
   </div>
@@ -236,7 +239,7 @@
 </main>
 
 <footer class="rodape">
-  <img src="img/sa-ouro.webp" alt="" class="rod-sa" width="516" height="559">
+  <img src="img/sa-ouro-p.webp" alt="" class="rod-sa" width="185" height="200">
   <img src="img/escrita.svg" alt="Silva e Aguiar" class="rod-esc" width="1184" height="675">
   <p class="rod-adv">Advogados</p>
   <ul class="rod-socios">
@@ -247,6 +250,6 @@
   <p class="rod-lrgz">Site por <a href="https://lrgz.com.br">L R G Z</a></p>
 </footer>
 
-<script src="js/main.js?v=1"></script>
+<script src="js/main.js?v=2" defer></script>
 </body>
 </html>
